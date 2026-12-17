@@ -1,0 +1,14 @@
+DarkQuest
+Copyright 2026 Luiz Bizzio
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product bundles the following third-party components:
+
+- libadb-android 3.1.1 (https://github.com/MuntashirAkon/libadb-android)
+  Dual licensed GPL-3.0-or-later OR Apache-2.0; used here under the Apache License 2.0.
+- spake2-android 2.2.1 (https://github.com/MuntashirAkon/spake2-java)
+  GNU Lesser General Public License v3.0, unmodified; source available at the link above.
+- Conscrypt 2.5.3 (https://github.com/google/conscrypt) - Apache License 2.0.
+- Bouncy Castle 1.80 (https://www.bouncycastle.org) - MIT-style Bouncy Castle License.
+- AndroidX Annotation (https://developer.android.com/jetpack/androidx) - Apache License 2.0.

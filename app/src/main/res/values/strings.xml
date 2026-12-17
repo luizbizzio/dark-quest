@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">DarkQuest</string>
+    <string name="version_fmt" translatable="false">v%1$s</string>
+    <string name="github" translatable="false">GitHub</string>
+    <string name="tagline">Listen with the displays off</string>
+    <string name="status_audio_only">Audio only</string>
+    <string name="status_changing">Switching displays</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_setup">Setup needed</string>
+    <string name="status_no_wifi">No Wi-Fi</string>
+    <string name="action_off">Turn displays off</string>
+    <string name="action_on">Turn displays on</string>
+    <string name="start_failed">Unable to start audio-only mode.</string>
+    <string name="setup_title">One-time setup</string>
+    <string name="setup_body">1. Connect to Wi-Fi (internet is not needed).\n2. Tap Open Wireless debugging, turn it on and choose Pair device with pairing code.\n3. Type the code below. Pairing starts by itself.</string>
+    <string name="open_dev">Open Wireless debugging</string>
+    <string name="dev_unavailable">Couldn\'t open Wireless debugging. Open Android Settings &gt; Developer options &gt; Wireless debugging.</string>
+    <string name="pair_hint">6-digit pairing code</string>
+    <string name="enter_code">Enter the six-digit pairing code.</string>
+    <string name="diagnostics_copied">Diagnostics copied.</string>
+    <string name="copy_diagnostics">Copy diagnostics</string>
+    <string name="msg_active">Lock and unlock your headset to return to normal.</string>
+    <string name="msg_busy">Checking the saved connection.</string>
+    <string name="msg_ready">Start your audio in another app, then turn the displays off. Lock and unlock to return.</string>
+    <string name="reconnect_denied">Horizon OS did not allow automatic reconnect: after each reboot, turn on Wireless debugging in Android developer options.</string>
+    <string name="msg_no_wifi">Connect to Wi-Fi. Wireless debugging only works on Wi-Fi (internet is not needed).</string>
+    <string name="msg_need_setup">One-time setup: pair DarkQuest with the headset\'s wireless debugging.</string>
+    <string name="pairing_lost">The headset no longer trusts DarkQuest (pairing revoked). Pair again once.</string>
+    <string name="phase_enabling">Turning on wireless debugging…</string>
+    <string name="phase_searching">Looking for wireless debugging…</string>
+    <string name="phase_connecting">Connecting…</string>
+    <string name="phase_pairing">Pairing…</string>
+    <string name="phase_display_off">Turning displays off…</string>
+    <string name="phase_display_on">Turning displays on…</string>
+    <string name="err_no_service_toggle">Wireless debugging did not start. Check that this Wi-Fi network is allowed for wireless debugging.</string>
+    <string name="err_no_service">Wireless debugging is off. Turn it on in Android developer options and try again.</string>
+    <string name="err_no_pairing_service">Pairing service not found. Keep the pairing-code dialog open and try again.</string>
+    <string name="err_pairing_rejected">Pairing rejected. Check the code and try again.</string>
+    <string name="err_connect_failed">ADB connection failed. Turn on Wireless debugging and pair DarkQuest.</string>
+    <string name="err_not_shell">Not an authorized ADB shell.</string>
+    <string name="err_locked">Headset is locked. Wake it and try again.</string>
+    <string name="err_display_rejected">The headset did not accept the display-off request.</string>
+    <string name="err_display_api">Display power control is unavailable on this firmware.</string>
+    <string name="err_restore_hint">Lock and unlock the headset to restore the displays.</string>
+    <string name="err_connection">Connection unavailable.</string>
+    <string name="err_display_off">Could not turn off displays.</string>
+    <string name="notif_channel">Audio-only mode</string>
+    <string name="notif_text">Audio-only mode. Lock and unlock to return.</string>
+    <string name="by_author">by Luiz Bizzio</string>
+    <string name="language_title">Language</string>
+    <string name="language_auto">Automatic (headset language)</string>
+    <string name="timer_title">Turn off after</string>
+    <string name="timer_off">Immediately</string>
+    <string name="timer_label">Turn off after: %1$s</string>
+    <string name="timer_active">Displays turn off at %1$s.</string>
+    <string name="status_scheduled">Scheduled</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="timer_minutes">%1$d min</string>
+    <string name="dev_about">Developer options are off. Tap Open to start Android Settings, go to About and tap Build number 7 times. Then come back and tap this button again.</string>
+</resources>
