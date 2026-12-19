@@ -84,5 +84,5 @@ jobs:
           [[ "$version" == *-* ]] && prerelease=(--prerelease)
           gh release create "$tag" "$asset" \
             --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-            --title "DarkQuest $tag" "${prerelease[@]}" \
+            --title "$tag" "${prerelease[@]}" \
             --generate-notes  # starting point only: write the real notes on the release page
